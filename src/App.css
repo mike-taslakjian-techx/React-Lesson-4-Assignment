@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --yellow: #EDDD53;
+  --green: #57C785;
+  --white: #FFF;
+  --black: #000;
+  --blue: hsl(214, 100%, 55%);
+  --light-green: hsl(121, 75%, 95%);
+  --gray: rgb(128, 128, 128);
+  --purple: #800080;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(331deg, var(--green) 50%, var(--yellow) 100%) no-repeat;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}

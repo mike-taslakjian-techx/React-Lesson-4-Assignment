@@ -1,0 +1,24 @@
+.article-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.article-section h1 {
+    margin-bottom: 50px;
+}
+
+.article-section textarea {
+    resize: vertical;
+    padding: 4px;
+    font-size: 1rem;
+} 
+
+.article-section button {
+    margin-top: 15px;
+    padding: 3px 5px;
+    width: 65px;
+    cursor: pointer;
+    margin-right: 15px;
+}
