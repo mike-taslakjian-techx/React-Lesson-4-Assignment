@@ -1,0 +1,27 @@
+header {
+    padding: 5px 15px;
+    height: 65px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--black);
+    color: var(--white);
+    position: fixed;
+    top: 0;
+    z-index: 1;
+    width: 100%;
+}
+
+header nav {
+    width: 70%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav button {
+    padding: 3px 5px;
+    cursor: pointer;
+}
